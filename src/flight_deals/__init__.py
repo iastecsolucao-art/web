@@ -1,0 +1,1 @@
+"""Flight deals search application."""
