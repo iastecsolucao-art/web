@@ -1,0 +1,11 @@
+{
+  "origin": "SAO",
+  "destination": "FOR",
+  "days_ahead": 30,
+  "nights_min": 3,
+  "nights_max": 7,
+  "currency": "BRL",
+  "max_price": 800,
+  "output_path": "results.json",
+  "direct_flights_only": true
+}
