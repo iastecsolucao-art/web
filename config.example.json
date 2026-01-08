@@ -7,5 +7,17 @@
   "currency": "BRL",
   "max_price": 800,
   "output_path": "results.json",
-  "direct_flights_only": true
+  "direct_flights_only": true,
+  "email": {
+    "enabled": false,
+    "from": "seuemail@exemplo.com",
+    "to": ["destinatario@exemplo.com"],
+    "subject": "Ofertas de passagens SP -> Fortaleza"
+  },
+  "smtp": {
+    "host": "smtp.seuprovedor.com",
+    "port": 587,
+    "user": "seuemail@exemplo.com",
+    "password": "SENHA_OU_TOKEN"
+  }
 }
